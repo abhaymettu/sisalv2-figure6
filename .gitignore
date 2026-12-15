@@ -1,0 +1,6 @@
+*.zip
+*.pdf
+*.csv
+.Rhistory
+.RData
+__pycache__/
